@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.claude/settings.local.json
+
+# Program bawaan (qpdf, Ghostscript, Tesseract): >200 MB dan satu berkas melewati batas 100 MB GitHub
+resources/bin/

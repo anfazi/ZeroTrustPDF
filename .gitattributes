@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Program dan data bawaan jangan pernah dinormalisasi akhir barisnya
+resources/bin/** -text
